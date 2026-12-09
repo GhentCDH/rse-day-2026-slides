@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 560" role="img" aria-labelledby="papa-title papa-desc">
+  <title id="papa-title">PAPA lifecycle: Prospective, Active, Passive, Archive</title>
+  <desc id="papa-desc">Four phases on a time axis. Prospective, before the proposal: intake, service fiche, cost estimate, DMP, exit plan. Active, the funding period: development, test environments, user support, security, monitoring, backups. Passive, five years after funding and renewable by three years: frozen and read-only with a simplified stack, security, monitoring and backups. Archive: the interactive service stops, data and code are deposited with a persistent identifier and the domain redirects for at least two years. At each transition an evaluation chooses between extend, simplify, archive or transfer.</desc>
+  <g font-family="PannoTextMedium, PannoTextLight, 'Helvetica Neue', Arial, sans-serif">
+    <rect x="20" y="150" width="220" height="110" rx="6" fill="#E9F0FA" stroke="#1E64C8" stroke-width="3"/>
+    <text x="130" y="208" font-size="40" fill="#1E64C8" text-anchor="middle">Prospective</text>
+    <text x="130" y="244" font-size="24" fill="#1E64C8" text-anchor="middle">before the proposal</text>
+    <text x="130" y="320" font-size="25" fill="#646464" text-anchor="middle">Intake, service fiche</text>
+    <text x="130" y="358" font-size="25" fill="#646464" text-anchor="middle">Cost estimate, DMP</text>
+    <text x="130" y="396" font-size="25" fill="#646464" text-anchor="middle">Exit plan agreed</text>
+    <rect x="260" y="150" width="420" height="110" rx="6" fill="#1E64C8" stroke="#1E64C8" stroke-width="3"/>
+    <text x="470" y="208" font-size="40" fill="#FFFFFF" text-anchor="middle">Active</text>
+    <text x="470" y="244" font-size="24" fill="#FFFFFF" text-anchor="middle">funding period</text>
+    <text x="470" y="320" font-size="25" fill="#646464" text-anchor="middle">Development, dev/test</text>
+    <text x="470" y="358" font-size="25" fill="#646464" text-anchor="middle">User support</text>
+    <text x="470" y="396" font-size="25" fill="#646464" text-anchor="middle">Security, monitoring, backups</text>
+    <rect x="700" y="150" width="420" height="110" rx="6" fill="#E9F0FA" stroke="#1E64C8" stroke-width="3"/>
+    <text x="910" y="208" font-size="40" fill="#1E64C8" text-anchor="middle">Passive</text>
+    <text x="910" y="244" font-size="24" fill="#1E64C8" text-anchor="middle">5 years after funding</text>
+    <text x="910" y="320" font-size="25" fill="#646464" text-anchor="middle">Functionally frozen, read-only</text>
+    <text x="910" y="358" font-size="25" fill="#646464" text-anchor="middle">Security, monitoring, backups</text>
+    <text x="910" y="396" font-size="25" fill="#646464" text-anchor="middle">Simplified stack</text>
+    <rect x="1280" y="150" width="300" height="110" rx="6" fill="#FFFFFF" stroke="#1E64C8" stroke-width="3" stroke-dasharray="8 6"/>
+    <text x="1430" y="208" font-size="40" fill="#1E64C8" text-anchor="middle">Archive</text>
+    <text x="1430" y="244" font-size="24" fill="#1E64C8" text-anchor="middle">open-ended</text>
+    <text x="1430" y="320" font-size="25" fill="#646464" text-anchor="middle">Interactive service stops</text>
+    <text x="1430" y="358" font-size="25" fill="#646464" text-anchor="middle">Data + code deposited (PID)</text>
+    <text x="1430" y="396" font-size="25" fill="#646464" text-anchor="middle">Domain redirects ≥ 2 years</text>
+    <rect x="1130" y="164" width="130" height="82" rx="6" fill="none" stroke="#1E64C8" stroke-width="2" stroke-dasharray="6 6"/>
+    <text x="1195" y="200" font-size="24" fill="#1E64C8" text-anchor="middle">+3 years</text>
+    <text x="1195" y="230" font-size="20" fill="#646464" text-anchor="middle">renewable</text>
+    <line x1="20" y1="110" x2="1560" y2="110" stroke="#646464" stroke-width="2"/>
+    <path d="M1560 102 L1580 110 L1560 118 z" fill="#646464"/>
+    <text x="20" y="90" font-size="22" fill="#646464" text-anchor="start">time</text>
+    <path d="M250 92 l16 18 l-16 18 l-16 -18 z" fill="#FFD200" stroke="#202020" stroke-width="1.5"/>
+    <path d="M690 92 l16 18 l-16 18 l-16 -18 z" fill="#FFD200" stroke="#202020" stroke-width="1.5"/>
+    <path d="M1270 92 l16 18 l-16 18 l-16 -18 z" fill="#FFD200" stroke="#202020" stroke-width="1.5"/>
+    <text x="1570" y="90" font-size="22" fill="#202020" text-anchor="end">◆ evaluation: extend · simplify · archive · transfer</text>
+  </g>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" role="img" aria-labelledby="title desc">
+  <title id="title">GhentCDH: three roles</title>
+  <desc id="desc">GhentCDH branches into three roles: heritage and public history, teaching, and the core facility. The core facility, with four FTE developers plus project-funded staff, is highlighted as the speaker's responsibility.</desc>
+  <defs>
+    <g id="dev">
+      <circle cx="0" cy="0" r="15"/>
+      <path d="M-24 52 v-8 a24 24 0 0 1 48 0 v8 z"/>
+    </g>
+  </defs>
+  <g font-family="PannoTextMedium, PannoTextLight, 'Helvetica Neue', Arial, sans-serif">
+    <!-- top node -->
+    <rect x="620" y="30" width="360" height="96" rx="8" fill="#1E64C8"/>
+    <text x="800" y="92" text-anchor="middle" font-size="44" fill="#FFFFFF">GhentCDH</text>
+
+    <!-- connectors -->
+    <path d="M800 126 V180 M300 244 V180 H1300 V244 M800 180 V244" fill="none" stroke="#1E64C8" stroke-width="3"/>
+    <g fill="#FFD200">
+      <circle cx="300" cy="240" r="7"/>
+      <circle cx="800" cy="240" r="7"/>
+      <circle cx="1300" cy="240" r="7"/>
+    </g>
+
+    <!-- card 1: heritage & public history -->
+    <rect x="80" y="256" width="440" height="254" fill="#FFFFFF" stroke="#C8D7EE" stroke-width="2"/>
+    <text x="300" y="330" text-anchor="middle" font-size="40" fill="#1E64C8">Heritage &amp;</text>
+    <text x="300" y="378" text-anchor="middle" font-size="40" fill="#1E64C8">public history</text>
+    <text x="300" y="436" text-anchor="middle" font-size="26" fill="#646464">Digital heritage for</text>
+    <text x="300" y="470" text-anchor="middle" font-size="26" fill="#646464">a wider public</text>
+
+    <!-- card 2: teaching -->
+    <rect x="580" y="256" width="440" height="254" fill="#FFFFFF" stroke="#C8D7EE" stroke-width="2"/>
+    <text x="800" y="330" text-anchor="middle" font-size="40" fill="#1E64C8">Teaching &amp; Research</text>
+    <text x="800" y="388" text-anchor="middle" font-size="26" fill="#646464">Digital skills for</text>
+    <text x="800" y="422" text-anchor="middle" font-size="26" fill="#646464">students and researchers</text>
+
+    <!-- card 3: core facility (highlighted) -->
+    <rect x="1080" y="256" width="440" height="424" fill="#E9F0FA"/>
+    <rect x="1080" y="256" width="440" height="8" fill="#FFD200"/>
+    <text x="1300" y="330" text-anchor="middle" font-size="40" fill="#1E64C8">Core facility</text>
+    <text x="1300" y="388" text-anchor="middle" font-size="26" fill="#646464">Digital support for</text>
+    <text x="1300" y="422" text-anchor="middle" font-size="26" fill="#646464">(humanities) researchers</text>
+    <g fill="#1E64C8">
+      <use href="#dev" x="1216" y="478"/>
+      <use href="#dev" x="1272" y="478"/>
+      <use href="#dev" x="1328" y="478"/>
+      <use href="#dev" x="1384" y="478"/>
+    </g>
+    <text x="1300" y="584" text-anchor="middle" font-size="32" fill="#202020">4 Research Software Engineers</text>
+  </g>
+</svg>

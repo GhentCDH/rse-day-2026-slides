@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 350" role="img" aria-labelledby="title desc">
+<title id="title">Four outcomes at each evaluation</title><desc id="desc">Extend, simplify, archive or transfer. Renewal requires an explicit decision.</desc>
+<g font-family="PannoTextNormal,Arial,sans-serif" fill="#1E64C8" stroke="#1E64C8" stroke-width="3">
+<path d="M40 20H580" stroke="#FFD200" stroke-width="7"/>
+<text x="310" y="72" text-anchor="middle" stroke="none" font-size="34">At every evaluation</text>
+<g fill="#E9F0FA"><rect x="30" y="105" width="265" height="100"/><rect x="325" y="105" width="265" height="100"/><rect x="30" y="230" width="265" height="100"/><rect x="325" y="230" width="265" height="100"/></g>
+<g fill="none" stroke-width="4"><path d="M60 155H100 M80 135V175 M355 155H395"/>
+<rect x="60" y="262" width="42" height="34"/><path d="M55 256H107 M70 273H92 M355 280H400m-12-12 12 12-12 12"/></g>
+<g stroke="none" font-size="30"><text x="125" y="166">Extend</text><text x="420" y="166">Simplify</text><text x="125" y="291">Archive</text><text x="420" y="291">Transfer</text></g>
+</g></svg>

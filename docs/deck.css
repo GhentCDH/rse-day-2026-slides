@@ -1,0 +1,313 @@
+/* Deck-specific styles. Theme classes live in theme-ugent/ugent.css. */
+
+/* --- Before/after stack pyramids (IPEM archive case study) --------------- */
+/* The pyramids are SVGs in images/ (ipem-stack-before.svg / -after.svg).
+   deck.js inlines them so the Panno webfont applies; colours below match the SVGs. */
+
+.reveal .stack-compare {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: end;
+  gap: 40px;
+  margin-top: 16px;
+}
+
+.reveal .stack-col h3 {
+  font-size: 0.7em;
+  margin: 0 0 14px;
+}
+
+.reveal .stack-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 440px;
+  margin: 0;
+}
+
+.reveal .stack-arrow {
+  font-size: 1.6em;
+  color: var(--ugent-blue);
+  align-self: center;
+}
+
+.reveal .stack-note {
+  font-size: 0.5em;
+  color: var(--ugent-grey);
+  margin: 12px 0 0;
+}
+
+.reveal .stack-note .dot {
+  display: inline-block;
+  width: 0.8em;
+  height: 0.8em;
+  margin-right: 0.4em;
+  vertical-align: -0.05em;
+  background: var(--ugent-yellow);
+}
+
+.reveal .stack-legend {
+  font-size: 0.45em;
+  color: var(--ugent-grey);
+  margin: 18px 0 0;
+}
+
+.reveal .stack-legend .key {
+  display: inline-block;
+  width: 1.6em;
+  height: 0.9em;
+  margin: 0 0.4em 0 1.2em;
+  vertical-align: -0.1em;
+  border: 2px solid var(--ugent-blue);
+}
+
+.reveal .stack-legend .key:first-child { margin-left: 0; }
+.reveal .stack-legend .key.care { background: var(--ugent-pale); border-left: 8px solid var(--ugent-yellow); }
+.reveal .stack-legend .key.static { background: #fff; border-style: dashed; }
+.reveal .stack-legend .key.absent { border: 2px dashed #bbb; }
+
+/* --- Shared helpers --------------------------------------------------------- */
+
+.reveal .takeaway {
+  margin-top: 28px;
+  padding: 14px 22px;
+  border-left: 8px solid var(--ugent-yellow);
+  background: var(--ugent-pale);
+  font-size: 0.62em;
+  line-height: 1.4;
+}
+
+.reveal .source-line {
+  margin-top: 24px;
+  font-size: 0.45em;
+  color: var(--ugent-grey);
+}
+
+.reveal .muted { color: var(--ugent-grey); font-size: 0.85em; }
+.reveal ul.tight { font-size: 0.62em; margin-left: 1.1em; }
+.reveal ul.tight li { margin: 0.25em 0; line-height: 1.35; }
+.reveal #service-fiche .block p { font-size: 0.62em; }
+
+/* Inlined SVG figures (deck.js replaces <img class="inline-svg"> with <svg>). */
+.reveal .roles-svg,
+.reveal .papa-svg,
+.reveal .anatomy-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+.reveal .roles-svg { max-height: 640px; }
+.reveal .papa-svg { max-height: 560px; }
+.reveal .anatomy-svg { max-height: 520px; }
+
+/* --- 2 · Hook ---------------------------------------------------------------- */
+
+.reveal .big-quote {
+  margin: 120px 0 36px;
+  padding: 0 0 0 36px;
+  border-left: 12px solid var(--ugent-yellow);
+  box-shadow: none;
+  width: auto;
+  font-family: var(--ugent-font-semibold);
+  font-style: normal;
+  font-size: 1.5em;
+  line-height: 1.2;
+  color: var(--ugent-blue);
+  text-align: left;
+}
+.reveal .big-quote em { font-style: normal; text-decoration: underline; text-decoration-color: var(--ugent-yellow); text-decoration-thickness: 0.12em; }
+.reveal .quote-follow { font-size: 0.62em; line-height: 1.5; color: var(--ugent-black); }
+
+/* --- 4 · Anatomy + portfolio ------------------------------------------------- */
+
+.reveal .anatomy-grid {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 48px;
+  align-items: center;
+}
+.reveal .stat-col { display: flex; flex-direction: column; gap: 10px; }
+.reveal .stat { margin: 0; font-size: 0.6em; color: var(--ugent-grey); line-height: 1.2; }
+.reveal .stat .num {
+  display: inline-block;
+  min-width: 2.3em;
+  font-family: var(--ugent-font-semibold);
+  font-size: 1.9em;
+  color: var(--ugent-blue);
+}
+
+/* --- 5 · Problem: animated budget timeline ------------------------------------ */
+
+.reveal .budget-svg { display: block; width: 100%; height: auto; max-height: 500px; margin: 0 auto 6px; cursor: pointer; }
+.reveal ul.problem-points { margin-top: 10px; }
+
+/* --- 6 · AI finds bugs -------------------------------------------------------- */
+
+.reveal .split-yay { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 20px; }
+.reveal .split-yay > div { padding: 24px 28px; font-size: 0.62em; line-height: 1.45; }
+.reveal .split-yay .yay { background: var(--ugent-pale); border-top: 8px solid var(--ugent-blue); }
+.reveal .split-yay .nay { background: #fff5cc; border-top: 8px solid var(--ugent-yellow); }
+.reveal .split-head { font-family: var(--ugent-font-semibold); font-size: 1.35em; margin: 0 0 12px; color: var(--ugent-black); }
+.reveal .split-head span { color: var(--ugent-blue); }
+.reveal .nay .split-head span { color: #a15c00; }
+
+/* --- 8 · Thesis ---------------------------------------------------------------- */
+
+.reveal .slides section.bg-primary h2.thesis { font-size: 2.2em; margin: 220px 0 30px; text-align: left; }
+.reveal .thesis-sub { font-size: 0.85em; line-height: 1.4; text-align: left; color: #fff; }
+
+/* --- 10 · Service fiche --------------------------------------------------------- */
+
+.reveal .outcomes { display: flex; flex-wrap: wrap; gap: 10px; margin: 6px 0 18px; }
+.reveal .outcomes span {
+  padding: 6px 16px;
+  background: var(--ugent-blue);
+  color: #fff;
+  font-family: var(--ugent-font-semibold);
+  font-size: 0.9em;
+  border-radius: 999px;
+}
+.reveal .fiche-quote {
+  margin: 18px 0 0;
+  padding: 10px 0 10px 20px;
+  border-left: 8px solid var(--ugent-yellow);
+  box-shadow: none;
+  width: auto;
+  font-style: normal;
+  font-family: var(--ugent-font-semibold);
+  color: var(--ugent-blue);
+  text-align: left;
+}
+
+/* --- 15 · Lifecycles table -------------------------------------------------------- */
+
+.reveal table.lifecycles { width: 100%; font-size: 0.6em; border-collapse: collapse; margin-top: 10px; }
+.reveal table.lifecycles th { text-align: left; color: var(--ugent-blue); border-bottom: 3px solid var(--ugent-blue); padding: 8px 14px; }
+.reveal table.lifecycles td { vertical-align: top; padding: 14px; border-bottom: 1px solid #d8d8d8; line-height: 1.4; }
+.reveal table.lifecycles td:last-child { background: var(--ugent-pale); }
+
+/* --- 17 · Takeaways ---------------------------------------------------------------- */
+
+.reveal ol.takeaways li { margin: 0.5em 0; font-size: 0.9em; line-height: 1.35; }
+
+/* --- 5b · Software erosion ------------------------------------------------------ */
+
+.reveal .erosion-svg { display: block; width: 100%; height: auto; max-height: 560px; margin: 0 auto; }
+.reveal .erosion-legend {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr;
+  gap: 24px;
+  margin-top: 14px;
+}
+.reveal .erosion-legend p {
+  margin: 0;
+  padding: 10px 14px;
+  border-top: 6px solid var(--ugent-yellow);
+  background: var(--ugent-pale);
+  font-size: 0.48em;
+  line-height: 1.35;
+}
+.reveal .erosion-legend p:first-child { border-top-color: var(--ugent-blue); }
+.reveal .erosion-legend strong { display: block; color: var(--ugent-blue); font-size: 1.15em; margin-bottom: 2px; }
+
+/* Project examples reused from the Sampo-UI introduction deck. */
+.reveal .project-layout { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 45px; align-items: center; }
+.reveal .project-layout ul { font-size: 0.75em; }
+.reveal .project-pile { position: relative; height: 560px; perspective: 1400px; }
+.reveal .project-shot { position: absolute; width: 510px; margin: 0; padding: 9px; background: white; border: 1px solid var(--ugent-pale); box-shadow: 0 16px 28px #20202030; }
+.reveal .project-shot img { display: block; width: 100%; height: 240px; object-fit: cover; object-position: top; margin: 0; }
+.reveal .project-shot figcaption { color: var(--ugent-blue); font-size: 17px; padding: 7px 5px 0; }
+.reveal .project-shot:nth-child(1) { top: 5px; left: 30px; transform: rotate(-9deg) rotateY(-8deg); }
+.reveal .project-shot:nth-child(2) { top: 85px; left: 130px; transform: rotate(7deg) rotateY(-8deg); }
+.reveal .project-shot:nth-child(3) { top: 175px; left: 15px; transform: rotate(-5deg) rotateY(-8deg); }
+.reveal .project-shot:nth-child(4) { top: 265px; left: 125px; transform: rotate(4deg) rotateY(-8deg); }
+
+/* Falling screenshot stack: Reveal fragments animate one card per click. */
+.reveal .interface-pile { position: relative; height: 830px; perspective: 1800px; cursor: pointer; }
+.reveal .slides .interface-card {
+  position: absolute; left: var(--card-x); top: var(--card-y); width: 1250px;
+}
+.reveal .slides .interface-card.fragment {
+  opacity: 0; visibility: hidden; transform: translateY(-45px) scale(1.04);
+  transition: opacity 300ms ease, transform 450ms ease, visibility 300ms ease;
+}
+.reveal .slides .interface-card.fragment.visible { opacity: 1; visibility: visible; transform: translateY(0) scale(1); }
+.reveal .interface-card img {
+  display: block; width: auto; max-width: 100%; height: 740px; object-fit: contain; margin: 0 auto;
+  box-sizing: border-box; padding: 8px; background: white;
+  border: 1px solid var(--ugent-pale); box-shadow: 0 15px 30px #20202035;
+  transform: rotate(var(--card-angle)) rotateY(-2deg);
+  transition: transform 350ms ease;
+}
+.reveal .interface-card.current-fragment img { transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal .slides .interface-card.fragment { transition: none; }
+  .reveal .interface-card img { transition: none; }
+}
+
+
+
+/* A single caption follows the top visible card, without rotating with it. */
+.reveal .interface-pile-slide .interface-caption {
+  position: absolute;
+  top: 800px;
+  left: 70px;
+  right: 70px;
+  margin: 0;
+  color: var(--ugent-blue);
+  font-size: 28px;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.reveal .reference-list { font-size: 0.62em; line-height: 1.4; }
+.reveal .reference-list p { margin: 0 0 32px; }
+
+/* Problems-to-solutions transition: two pressures feed two complementary responses. */
+.reveal .maintenance-pressures,
+.reveal .maintenance-responses { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+.reveal .maintenance-pressures { margin-top: 30px; }
+.reveal .maintenance-pressures > div { border-left: 8px solid var(--ugent-yellow); padding: 12px 24px; background: #fff8d6; }
+.reveal .transition-slide h3 { font-size: 0.84em; margin: 0 0 14px; }
+.reveal .transition-slide p { font-size: 0.62em; line-height: 1.4; margin: 0; }
+.reveal .maintenance-responses > div { border-top: 4px solid var(--ugent-blue); padding-top: 20px; }
+.reveal .maintenance-responses h3 { display: flex; align-items: center; gap: 18px; }
+.reveal .maintenance-responses h3 span { background: var(--ugent-yellow); color: var(--ugent-blue); padding: 5px 15px; }
+.reveal .maintenance-responses .response-principle { font-family: var(--ugent-font-semibold); color: var(--ugent-blue); margin: 0 0 16px; }
+
+.reveal .maintenance-responses { margin-top: 40px; }
+
+.reveal .pihka-heading { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+.reveal .pihka-heading h2 { margin: 0; }
+.reveal .pihka-logo { width: 240px; height: auto; margin: 0; color: var(--ugent-blue); }
+.reveal .pihka-layout { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 30px; align-items: center; }
+.reveal .pihka-browser { display: block; width: 100%; height: auto; margin: 0; }
+
+.reveal .tradeoffs-layout { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 48px; align-items: center; }
+.reveal .tradeoffs-layout ul.tight li { margin: 0.65em 0; }
+.reveal .publication-boundary { display: block; width: 100%; height: auto; margin: 0; }
+
+.reveal .takeaway-symbols { display: block; width: 100%; height: auto; margin: 30px 0 18px; }
+.reveal .takeaway-columns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; }
+.reveal .takeaway-columns > div { border-top: 5px solid var(--ugent-yellow); padding-top: 22px; }
+.reveal .takeaway-columns h3 { font-size: 0.86em; line-height: 1.2; margin: 0 0 24px; }
+.reveal .takeaway-columns p { font-size: 0.62em; line-height: 1.4; margin: 0 0 20px; }
+
+.reveal .sla-layout { display: grid; grid-template-columns: 1.15fr 1fr; gap: 65px; align-items: start; margin-top: 30px; }
+.reveal .sla-agreement { border-top: 7px solid var(--ugent-blue); border-bottom: 2px solid var(--ugent-pale); padding: 22px 0 12px; }
+.reveal .sla-agreement h3 { font-size: 0.8em; margin: 0 0 26px; }
+.reveal .sla-agreement dl { margin: 0; font-size: 0.58em; line-height: 1.35; }
+.reveal .sla-agreement dl > div { display: grid; grid-template-columns: 135px 1fr; gap: 18px; border-top: 1px solid #d5e0ef; padding: 12px 0; }
+.reveal .sla-agreement dt { color: var(--ugent-blue); font-family: var(--ugent-font-semibold); }
+.reveal .sla-agreement dd { margin: 0; }
+.reveal .sla-evaluation { display: block; width: 100%; height: auto; margin: 0; }
+.reveal .sla-notice { font-size: 0.7em; line-height: 1.35; text-align: center; margin: 28px 0 18px; }
+.reveal .sla-notice strong { color: var(--ugent-blue); }
+.reveal .sla-renewal { border-left: 8px solid var(--ugent-yellow); background: var(--ugent-pale); padding: 14px 20px; font-size: 0.8em; color: var(--ugent-blue); font-family: var(--ugent-font-semibold); text-align: center; }
+
+.reveal ul.principle-hooks { display: grid; gap: 14px; list-style: none; margin: 20px 0 0; padding: 0; }
+.reveal .principle-hooks li { display: grid; grid-template-columns: 90px 1fr; gap: 28px; align-items: center; margin: 0; }
+.reveal .principle-hooks img { display: block; width: 82px; height: 82px; margin: 0; }
+.reveal .principle-hooks h3 { font-size: 0.75em; margin: 0 0 5px; }
+.reveal .principle-hooks p { font-size: 0.58em; line-height: 1.35; margin: 0; }

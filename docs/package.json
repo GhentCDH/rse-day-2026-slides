@@ -1,0 +1,14 @@
+{
+  "name": "rse-day-2026-projects-end-improved",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Projects End. Infrastructure Lives On? Talk at the 4th Belgian RSE Day (reveal.js, UGent theme)",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "serve": "python3 -m http.server 8000",
+    "vendor": "mkdir -p vendor/reveal.js/plugin && cp node_modules/reveal.js/dist/reset.css node_modules/reveal.js/dist/reveal.css node_modules/reveal.js/dist/reveal.js node_modules/reveal.js/LICENSE vendor/reveal.js/ && cp node_modules/reveal.js/dist/plugin/notes.js vendor/reveal.js/plugin/"
+  },
+  "devDependencies": {
+    "reveal.js": "6.0.2"
+  }
+}

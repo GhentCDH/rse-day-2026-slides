@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 510" role="img" aria-labelledby="title desc">
+<title id="title">Pihka: static files, queries in the browser</title>
+<desc id="desc">A web server delivers one folder containing JavaScript, a SQLite database and PMTiles maps. The browser runs SQLite in WebAssembly and provides search, relations and maps.</desc>
+<g font-family="PannoTextNormal, Arial, sans-serif" fill="#1E64C8">
+<path d="M30 90V65h110l24 25h155v330H30Z" fill="#E9F0FA" stroke="#1E64C8" stroke-width="3"/>
+<text x="55" y="137" font-size="28" font-weight="bold">One static folder</text>
+<g fill="#fff" stroke="#1E64C8" stroke-width="2"><rect x="55" y="163" width="238" height="58"/><rect x="55" y="238" width="238" height="58"/><rect x="55" y="313" width="238" height="58"/></g>
+<g font-size="24"><text x="72" y="200">HTML + JavaScript</text><text x="72" y="275">SQLite database</text><text x="72" y="350">PMTiles maps</text></g>
+<path d="M334 245H419m-13-13 13 13-13 13" fill="none" stroke="#1E64C8" stroke-width="4"/>
+<text x="377" y="214" text-anchor="middle" font-size="21">HTTP</text>
+<rect x="438" y="91" width="292" height="329" rx="8" fill="#fff" stroke="#1E64C8" stroke-width="3"/>
+<path d="M438 132H730" stroke="#1E64C8" stroke-width="3"/>
+<g fill="#FFD200"><circle cx="458" cy="112" r="5"/><circle cx="477" cy="112" r="5"/><circle cx="496" cy="112" r="5"/></g>
+<text x="584" y="177" font-size="30" text-anchor="middle" font-weight="bold">Browser</text>
+<rect x="461" y="202" width="246" height="82" fill="#E9F0FA"/>
+<text x="584" y="236" font-size="25" text-anchor="middle">SQLite</text><text x="584" y="265" font-size="22" text-anchor="middle">in WebAssembly</text>
+<text x="584" y="326" font-size="24" text-anchor="middle">Search · relations</text><text x="584" y="364" font-size="24" text-anchor="middle">Maps · detail views</text>
+<text x="380" y="472" font-size="27" text-anchor="middle" font-weight="bold">Server serves files. Browser runs queries.</text>
+</g></svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" role="img" aria-labelledby="anatomy-title anatomy-desc">
+  <title id="anatomy-title">Anatomy of one research application</title>
+  <desc id="anatomy-desc">One application consists of a web interface, backend, search engine, cache, database, data-mapping layer and identity service, each needing care. Production is backed by separate test and development copies, which double or triple the maintenance.</desc>
+  <g font-family="PannoTextMedium, PannoTextLight, 'Helvetica Neue', Arial, sans-serif">
+    <rect x="92" y="28" width="760" height="520" rx="10" fill="#FFFFFF" stroke="#1E64C8" stroke-width="2" stroke-opacity="0.6"/>
+    <text x="838" y="54" font-size="22" fill="#646464" text-anchor="end">development</text>
+    <rect x="56" y="64" width="760" height="520" rx="10" fill="#FFFFFF" stroke="#1E64C8" stroke-width="2" stroke-opacity="0.6"/>
+    <text x="802" y="90" font-size="22" fill="#646464" text-anchor="end">test</text>
+    <rect x="20" y="100" width="760" height="520" rx="10" fill="#FFFFFF" stroke="#1E64C8" stroke-width="3"/>
+    <text x="46" y="138" font-size="24" fill="#1E64C8" text-anchor="start">production</text>
+    <line x1="400" y1="202" x2="400" y2="312" stroke="#1E64C8" stroke-width="2"/>
+    <line x1="400" y1="312" x2="180" y2="422" stroke="#1E64C8" stroke-width="2"/>
+    <line x1="400" y1="312" x2="620" y2="422" stroke="#1E64C8" stroke-width="2"/>
+    <line x1="400" y1="312" x2="400" y2="532" stroke="#1E64C8" stroke-width="2"/>
+    <line x1="400" y1="312" x2="620" y2="532" stroke="#1E64C8" stroke-width="2"/>
+    <line x1="180" y1="422" x2="180" y2="532" stroke="#1E64C8" stroke-width="2"/>
+    <line x1="400" y1="532" x2="180" y2="532" stroke="#1E64C8" stroke-width="2"/>
+    <rect x="300" y="170" width="200" height="64" rx="4" fill="#E9F0FA" stroke="#1E64C8" stroke-width="2"/>
+    <rect x="301" y="171" width="8" height="62" fill="#FFD200"/>
+    <text x="404" y="211" font-size="26" fill="#202020" text-anchor="middle">Web interface</text>
+    <rect x="300" y="280" width="200" height="64" rx="4" fill="#E9F0FA" stroke="#1E64C8" stroke-width="2"/>
+    <rect x="301" y="281" width="8" height="62" fill="#FFD200"/>
+    <text x="404" y="321" font-size="26" fill="#202020" text-anchor="middle">Backend</text>
+    <rect x="80" y="390" width="200" height="64" rx="4" fill="#E9F0FA" stroke="#1E64C8" stroke-width="2"/>
+    <rect x="81" y="391" width="8" height="62" fill="#FFD200"/>
+    <text x="184" y="431" font-size="26" fill="#202020" text-anchor="middle">Search engine</text>
+    <rect x="520" y="390" width="200" height="64" rx="4" fill="#E9F0FA" stroke="#1E64C8" stroke-width="2"/>
+    <rect x="521" y="391" width="8" height="62" fill="#FFD200"/>
+    <text x="624" y="431" font-size="26" fill="#202020" text-anchor="middle">Cache</text>
+    <rect x="80" y="500" width="200" height="64" rx="4" fill="#E9F0FA" stroke="#1E64C8" stroke-width="2"/>
+    <rect x="81" y="501" width="8" height="62" fill="#FFD200"/>
+    <text x="184" y="541" font-size="26" fill="#202020" text-anchor="middle">Database</text>
+    <rect x="300" y="500" width="200" height="64" rx="4" fill="#E9F0FA" stroke="#1E64C8" stroke-width="2"/>
+    <rect x="301" y="501" width="8" height="62" fill="#FFD200"/>
+    <text x="404" y="541" font-size="26" fill="#202020" text-anchor="middle">Data mapping</text>
+    <rect x="520" y="500" width="200" height="64" rx="4" fill="#E9F0FA" stroke="#1E64C8" stroke-width="2"/>
+    <rect x="521" y="501" width="8" height="62" fill="#FFD200"/>
+    <text x="624" y="541" font-size="26" fill="#202020" text-anchor="middle">Identity service</text>
+    <text x="400" y="600" font-size="22" fill="#646464" text-anchor="middle">+ operating system, web server, TLS, backups, monitoring</text>
+  </g>
+</svg>

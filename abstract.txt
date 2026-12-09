@@ -1,0 +1,15 @@
+Projects End. Infrastructure Lives On?
+
+Project funding and sustainable digital infrastructure: experiences from digital humanities
+
+Suggested contribution for the 4th Belgian Research Software Engineering Day, 15 December 2026, VIB-UGent, Ghent.
+
+Abstract
+
+Research projects have an end date. Expectations for access to their results often do not. Databases, websites, and research tools are expected to remain available long after the funding that created them has disappeared. For research software engineers, this leaves a familiar gap: dependencies need updating, servers need administering, and security issues demand attention, even when no maintenance budget or clear owner remains.
+
+Drawing on experiences from digital humanities projects, this talk explores two complementary responses to that mismatch. The first is organisational: clear agreements about what will remain available, for how long, who is responsible, and what happens when funding ends. The second is architectural: designing software around the resources realistically available throughout its lifetime, with fewer dependencies, fewer external services, and simpler deployment.
+
+Pihka, a research data publication platform, provides a concrete example of this approach. Its design explores how static hosting, browser-based functionality, and portable data formats can support searchable, browsable research collections without maintaining a dedicated application backend. This approach fits bounded, read-only datasets; it also makes the trade-offs between functionality, ongoing costs, and long-term access explicit.
+
+The broader lesson is that software and data sustainability does not start when a project ends but should be clear at the start. Participants will leave with three practical takeaways: agree on the afterlife of research outputs, treat dependencies as future maintenance commitments, and design the smallest operational footprint that meets the long-term need.

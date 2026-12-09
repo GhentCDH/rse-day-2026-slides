@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects End. Infrastructure Lives On?</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="vendor/reveal.js/reset.css">
+  <link rel="stylesheet" href="vendor/reveal.js/reveal.css">
+  <link rel="stylesheet" href="./theme-ugent/ugent.css">
+  <link rel="stylesheet" href="deck.css?v=principle-hooks">
+</head>
+<body>
+<div class="reveal">
+<div class="slides">
+
+<!-- 1 · Title (0.5 min) -->
+<section class="ugent-title">
+  <img class="title-logo" src="./theme-ugent/images/logo_ugent_en.svg" alt="Ghent University">
+  <h1>Projects End.<br>Infrastructure Lives On?</h1>
+  <p class="deck-subtitle">Project funding and sustainable digital infrastructure: experiences from digital humanities</p>
+  <p class="authors">Joren Six · GhentCDH</p>
+  <p class="conference">4th Belgian RSE Day · 15 December 2026 · Ghent</p>
+  <aside class="notes">Research projects have an end date. Expectations for access to their results often do not. This talk is about that gap, and about two things we are doing about it: agreements and architecture.</aside>
+</section>
+
+<!-- 3 · GhentCDH (1.5 min) -->
+<section id="ghentcdh" class="content-slide figure-slide">
+  <h2>GhentCDH and its core facility</h2>
+  <img class="roles-svg inline-svg" src="images/ghentcdh-roles.svg" alt="GhentCDH branches into heritage and public history, teaching, and the core facility. The core facility, with four FTE developers plus project staff, is my responsibility.">
+  <aside class="notes">GhentCDH, the Ghent Centre for Digital Humanities, works on heritage and public history, teaching, and runs a core facility. I am responsible for the core facility: a small team of developers, about four FTE permanent, plus project-funded colleagues, who turn the ideas of humanities researchers into working software, and then keep it running.</aside>
+</section>
+
+<!-- 3 · GhentCDH projects (1.5 min) -->
+<section id="ghentcdh-interfaces" class="interface-pile-slide" aria-label="Similar interfaces across GhentCDH projects">
+<div class="interface-pile">
+<div class="interface-card" style="--card-x: 100px; --card-y: 25px; --card-angle: -2deg; z-index: 1"><img src="images/screenshots-ghentcdh-project/faceted-search-interfaces/bestor.png" alt="Bestor: Belgian science history"></div>
+<div class="fragment interface-card" data-fragment-index="1" style="--card-x: 170px; --card-y: 30px; --card-angle: 1deg; z-index: 2"><img src="images/screenshots-ghentcdh-project/cuneiform-inference.png" alt="Cuneiform tablet inference examples comparing input photographs, predicted surface normals and sketches."></div>
+<div class="fragment interface-card" data-fragment-index="2" style="--card-x: 175px; --card-y: 40px; --card-angle: 2deg; z-index: 3"><img src="images/screenshots-ghentcdh-project/faceted-search-interfaces/cinema_belgica.png" alt="Cinema Belgica: censorship in movies and cinemas"></div>
+<div class="fragment interface-card" data-fragment-index="3" style="--card-x: 120px; --card-y: 30px; --card-angle: -1.5deg; z-index: 4"><img src="images/screenshots-ghentcdh-project/faceted-search-interfaces/diplomata-belgica.png" alt="Diplomata Belgica how to find archives for mideval sources"></div>
+<div class="fragment interface-card" data-fragment-index="4" style="--card-x: 170px; --card-y: 40px; --card-angle: -1deg; z-index: 5"><img src="images/taulu-trailer.gif" alt="Taulu: automatically assign data to structure in scanned tables"></div>
+<div class="fragment interface-card" data-fragment-index="5" style="--card-x: 190px; --card-y: 50px; --card-angle: 1.5deg; z-index: 6"><img src="images/screenshots-ghentcdh-project/faceted-search-interfaces/evwrit.png" alt="EVWRIT greek texts search interface"></div>
+<div class="fragment interface-card" data-fragment-index="6" style="--card-x: 140px; --card-y: 35px; --card-angle: -2deg; z-index: 7"><img src="images/screenshots-ghentcdh-project/faceted-search-interfaces/gentgemapt.png" alt="Gent Gemapt: placing heritage data on maps"></div>
+<div class="fragment interface-card" data-fragment-index="7" style="--card-x: 160px; --card-y: 45px; --card-angle: 1deg; z-index: 8"><img src="images/screenshots-ghentcdh-project/faceted-search-interfaces/novelechoes.png" alt="Novel Echoes intertextual links"></div>
+<div class="fragment interface-card" data-fragment-index="8" style="--card-x: 140px; --card-y: 30px; --card-angle: 1deg; z-index: 9"><img src="images/screenshots-ghentcdh-project/numad_screenshot.png" alt="NuMAD: gathering Roman coin finds."></div>
+<div class="fragment interface-card" data-fragment-index="9" style="--card-x: 140px; --card-y: 50px; --card-angle: 1deg; z-index: 10"><img src="images/annotated-text-annotations.png" alt="Annotated Text component with Greek text annotations"></div>
+<div class="fragment interface-card" data-fragment-index="10" style="--card-x: 150px; --card-y: 40px; --card-angle: -1.5deg; z-index: 11"><img src="images/screenshots-ghentcdh-project/scheldegemapt.png" alt="Schelde Gemapt historical cadastral map with parcel boundaries and map timeline."></div>
+</div>
+<p class="interface-caption" aria-live="polite">Bestor: Belgian science history</p>
+<aside class="notes">Each click adds another project: Bestor, Cinema Belgica, Diplomata Belgica, EVWRIT, Gent Gemapt, Novel Echoes, NuMAD, Taulu, Annotated Text Schelde Gemapt and cuneiform tablet inference. Notice the similarities: filters on the side, search tools and a list of results. Different research projects repeatedly need similar interfaces, and every application needs maintenance. Screenshot stack reused from the Sampo-UI introduction deck. Additional media: https://github.com/GhentCDH/taulu/blob/main/data/trailer.gif and https://github.com/GhentCDH/annotated-text/blob/main/docs/_media/annotations.png. All media are local for offline use.</aside>
+</section>
+
+
+<!-- 5 · Problem (2 min) -->
+<section id="problem" class="content-slide">
+  <h2>Projects end, infrastructure lives on?</h2>
+  <img class="budget-svg inline-svg animated" src="images/budget-timeline.svg" alt="Animation: over four project years the budget drains to zero and the project ends; then the timeline keeps going for decades while access is still expected and unfunded maintenance grows. Expected online: indefinitely. Budget: zero.">
+  <ul class="tight problem-points">
+    <li>Funders pay for <strong>building</strong>; nobody pays for <strong>keeping it running</strong>. In reality the gap is quietly filled from other budgets.</li>
+    <li>Expectations are that costly digital infrastructure remains available.</li>
+    <li>Every new project <strong>adds maintenace workload</strong> to the pile; nothing ever leaves it.</li>
+  </ul>
+  <aside class="notes">[Let the animation run, about 16 seconds; click it to replay.] A project starts: year zero, full budget. Four years later the budget is gone and the project ends. Then the timeline keeps going. Five years, ten, twenty, fifty: the website is still expected to be online, and the four-year project shrinks to a sliver of its real lifetime. Meanwhile unfunded maintenance keeps growing. Who pays? Projects are funded as a one-off cost; in practice the gap is filled from other money, structural funding or other projects, which crowds out new work. And because every project adds applications and nothing is ever retired, the pile only grows.</aside>
+</section>
+
+<!-- 5b · Software erosion (1 min) -->
+<section id="erosion" class="content-slide">
+  <h2>Software erosion, and now a storm called AI</h2>
+  <img class="erosion-svg inline-svg animated" src="images/software-erosion.svg" alt="A cliff of software layers, application on top and research data at the base, eroding on its exposed side under a storm cloud labelled AI that drives wind, rain and hail into it. The data layer at the base holds.">
+  <div class="erosion-legend">
+    <p><strong>Erosion</strong> Software decays even when nobody touches it: everything around it keeps changing.</p>
+    <p><strong>Wind</strong> Shorter update cycles, dependency churn.</p>
+    <p><strong>Rain</strong> A steady stream of vulnerability reports.</p>
+    <p><strong>Hail</strong> Exploits that arrive within minutes (PHP).</p>
+  </div>
+  <aside class="notes">Software erosion, also called software rot: software that nobody changes still decays, because its environment changes. Operating systems, runtimes, libraries, browsers, certificates and security expectations all move on, and an application that stands still slowly stops fitting. Like a cliff, the exposed upper layers wear away first: the application and its framework and dependencies. Normally that is slow weathering. Now there is a storm, and its name is AI. Wind: update cycles get shorter and dependencies churn faster. Rain: a steady stream of vulnerability reports, because AI finds bugs at a scale we have not seen before. Hail: exploits that arrive within minutes of a disclosure. Note what holds at the base: the research data, if it is kept in open, simple formats. That is where we will come back to.</aside>
+</section>
+
+<!-- 6 ·Software erosion on speed AI finds bugs (1.5 min) -->
+<section id="ai-bugs" class="content-slide">
+  <h2>Software erosion is getting worse</h2>
+  <div class="split-yay">
+    <div class="yay"><p class="split-head">AI finds bugs. <span>Yay!</span></p><p>Detecting and fixing bugs results in more robust, secure software and systems.</p></div>
+    <div class="nay"><p class="split-head">AI finds bugs. <span>Oh no.</span></p><p>Attackers find them too, and fast. Assume a fresh vulnerability is exploited within minutes.</p></div>
+  </div>
+  <p class="takeaway">Shorter update cycles, more software erosion, unpatched servers or software is a security risk.</p>
+  <aside class="notes">AI-assisted bug finding makes software safer in the long run.. Linux bugs such as Copy.fail, Dirty Frag and Fragnesia were found with AI help. But attackers have the same tools: the time between disclosure and exploitation shrinks to minutes. For anyone running servers that means more updates, more often, each with a risk of breaking something. Unmaintained systems are the easiest targets. Source: 0110.be, "The age of AI exploits is here", and De Morgen, October 2026.</aside>
+</section>
+
+<!-- 4 · Invisible work: anatomy + portfolio (2.5 min) -->
+<section id="anatomy" class="content-slide">
+  <h2>Software erosion for "a website"</h2>
+  <div class="anatomy-grid">
+    <img class="anatomy-svg inline-svg" src="images/app-anatomy.svg" alt="One application: web interface, backend, search engine, cache, database, data mapping and identity service, with separate test and development copies.">
+    <div class="stat-col">
+      <p class="stat"><span class="num">86</span> applications</p>
+      <p class="stat"><span class="num">49</span> in production</p>
+      <p class="stat"><span class="num">165</span> app–service links</p>
+      <p class="stat"><span class="num">26</span> virtual machines</p>
+      <p class="stat"><span class="num">109</span> domain names</p>
+    </div>
+  </div>
+  <p class="takeaway">Each part needs its own care. Updating one can break another. Dev and test copies double or triple the required infrastructure and increases maintenance work.</p>
+  <aside class="notes">A research website is not one thing. Behind it there is a database, a backend, often a search engine, a cache, a data-mapping layer and an identity service. Each needs updates, and an update in one can break another, so we need development and test copies, which double or triple the maintenance. Multiply that by our portfolio: 86 applications, 49 in production, 28 shared services with 165 links between them, 26 virtual machines and 109 domain names. Nodegoat alone hosts 76 collaborative databases for more than 350 users.</aside>
+</section>
+
+
+<section id="problems-to-solutions" class="content-slide transition-slide">
+  <h2>Two pressures. Two responses.</h2>
+  <div class="maintenance-pressures">
+    <div><h3>Budget ends</h3><p>No funding for ongoing maintenance.</p></div>
+    <div><h3>Maintenance accelerates</h3><p>AI exposes vulnerabilities. Update cycles shorten.<br>The software foundation keeps shifting.</p></div>
+  </div>
+  <div class="maintenance-responses">
+    <div>
+      <h3><span>1</span> Lifecycle management</h3>
+      <p class="response-principle">Make explicit, realistic agreements.</p>
+      <p>Plan and fund maintenance up front.<br>Match the lifecycle to the budget.<br>Archive data sooner when funding ends.</p>
+    </div>
+    <div>
+      <h3><span>2</span> Software architecture</h3>
+      <p class="response-principle">Change the anatomy of the stack.</p>
+      <p>Design for little or no maintenance.<br>Reduce dependencies and moving parts.<br>Allow graceful erosion; keep data accessible.</p>
+    </div>
+  </div>
+  <aside class="notes">Two pressures come together: maintenance funding runs out, while the work of maintaining software keeps increasing. AI-assisted vulnerability discovery shortens update cycles, and the software foundation keeps shifting. We can respond in two ways. First, lifecycle management: explicit and realistic agreements, maintenance funding planned up front, and a lifecycle matched to the available budget, including earlier archiving. Second, architecture: change the anatomy of the stack to require little or no maintenance, with fewer moving parts and graceful erosion that preserves access to the data. The following slides develop these two responses.</aside>
+</section>
+
+<!-- 8 · Thesis (1 min)
+<section id="thesis" class="bg-primary" data-background-color="#1E64C8">
+  <h2 class="thesis">Data over application</h2>
+  <p class="thesis-sub">The interface is a temporary way in.<br>The research dataset is what has to last.</p>
+  <aside class="notes">This is the central idea of the rest of the talk. Research data should live for decades. The applications we build around it have a much shorter horizon. Too often data and application become entangled, and the data dies with the application. So: build every application so that data and presentation can be separated. Two consequences follow: agreements about the lifecycle, and an architecture that fits each phase.</aside>
+</section>
+
+ -->
+
+ <section id="thesis" class="bg-primary" data-background-color="#1E64C8">
+  <h2 class="thesis">1. Lifecycle management</h2>
+  <p class="thesis-sub">Be explicit and clear. define a project a project lifecycle.</p>
+  <aside class="notes">This is the central idea of the rest of the talk. Research data should live for decades. The applications we build around it have a much shorter horizon. Too often data and application become entangled, and the data dies with the application. So: build every application so that data and presentation can be separated. Two consequences follow: agreements about the lifecycle, and an architecture that fits each phase.</aside>
+</section>
+
+<!-- 9 · PAPA (2.5 min) -->
+<section id="papa" class="content-slide figure-slide">
+  <h2>1. Lifecycle: the PAPA lifecycle</h2>
+  <img class="papa-svg inline-svg" src="images/papa-lifecycle.svg" alt="Four phases: Prospective before the proposal, Active during funding, Passive for five years renewable by three, Archive. An evaluation at each transition chooses extend, simplify, archive or transfer.">
+  <p class="caption">Our proposal for the Faculty of Arts and Philosophy, Ghent University projects</p>
+  <aside class="notes">Our proposal is called PAPA: Prospective, Active, Passive, Archive. Prospective happens before the grant proposal is submitted: intake, a service fiche, a cost estimate, the data management plan and the exit plan. Active is the funding period with full support. Passive is by default five years after the funding ends, renewable by three years at a time, but only after an evaluation and with funding. In the passive phase the application is functionally frozen: security, monitoring and backups, no new features, no data changes. Archive: the interactive service stops; data and code are deposited with a persistent identifier. At every transition there is an evaluation with four possible outcomes: extend with funding, simplify, archive, or transfer to another custodian. Note: this is a proposal, not yet adopted policy.</aside>
+</section>
+
+<!-- 10 · Service fiche (1.5 min) -->
+<section id="service-fiche" class="content-slide">
+  <h2>1. Lifecycle: the service fiche (SLA)</h2>
+  <div class="sla-layout">
+    <div class="sla-agreement">
+      <h3>Agree before the proposal is submitted</h3>
+      <dl>
+        <div><dt>Ownership</dt><dd>Named academic owner and a substitute.</dd></div>
+        <div><dt>Scope</dt><dd>What is included — and explicitly excluded.</dd></div>
+        <div><dt>Technology</dt><dd>Supported building blocks; justify custom work.</dd></div>
+        <div><dt>Data</dt><dd>Open formats and a data management plan.</dd></div>
+        <div><dt>Budget</dt><dd>Maintenance during the active phase<br>and five passive years.</dd></div>
+        <div><dt>Exit plan</dt><dd>Repository, persistent identifier, domain kept<br>at least two years with a redirect.</dd></div>
+      </dl>
+    </div>
+    <div class="sla-review">
+      <img class="sla-evaluation inline-svg" src="images/sla-evaluation.svg" alt="At every evaluation, explicitly choose to extend, simplify, archive or transfer.">
+      <p class="sla-notice"><strong>6 months’ notice</strong><br>before a service stops.</p>
+      <p class="sla-renewal">No quiet renewal.</p>
+    </div>
+  </div>
+  <p class="source-line">Our proposal: make responsibilities, costs and the exit plan explicit from day one.</p>
+  <aside class="notes">The PAPA model becomes concrete in a service fiche: an extended cost estimate attached to the grant proposal. It names an academic owner and a substitute, says what is in scope and, just as important, what is not. It prefers a small set of supported building blocks; custom work needs a justification, because the variety of technologies matters as much as their number. It fixes data formats, the DMP, the maintenance cost for the active phase and for five passive years, and the exit scenario. If a funder does not allow recurring maintenance costs, the project is marked short-lived from day one and archived right after the funding ends. Every change means a new conversation and a new version of the fiche. There is no tacit renewal.</aside>
+</section>
+
+
+<!-- 15 · Three lifecycles (1.5 min) -->
+<section id="lifecycles" class="content-slide">
+  <h2>1. Lifecycles: examples</h2>
+  <table class="lifecycles">
+    <thead><tr><th>Project</th><th>What happened</th><th>Lesson</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Cinema Belgica</strong><br><span class="muted">cinema history</span></td><td>Made read-only and containerised after the active phase project, but software security issues are still relevant. Archived and handed to Cinematek.</td><td>Read-only is not maintenance-free. <em>Transfer</em> is a valid outcome.</td></tr>
+      <tr><td><strong>Narrative Sources</strong><br><span class="muted">medieval sources</span></td><td>Data since the late 1980s, carried through several applications. Now Pihka as front-end, plus a full open export.</td><td>Data outlives applications.</td></tr>
+      <tr><td><strong>DBBE</strong><br><span class="muted">Byzantine epigrams</span></td><td>A custom application with a complex database. The core data is deposited automatically published every month on a research-data platform.</td><td>Archive continuously, not at the end.</td></tr>
+    </tbody>
+  </table>
+  <aside class="notes">Three projects show that PAPA describes what already happens; the model makes it deliberate. Cinema Belgica: after the project, the application was made read-only and put in a container, a safer and lighter way to keep it online, but software erosion still caught up. In the end the data was archived and taken over by Cinematek, which brings it back to life in its own work. Narrative Sources started as an offline database in the late eighties and has lived through several applications; the data is the constant. Its passive phase uses Pihka. DBBE invested in an automatic archiving flow: every week the core research data is published on a research-data platform, so the archive phase is effectively already done.</aside>
+</section>
+
+
+
+<!-- 11 · Passive stack (1 min)
+<section id="passive-stack" class="content-slide">
+  <h2>2. Architecture: Maintenance  stack</h2>
+  <div class="two-col">
+    <div class="block">
+      <h3>Active phase</h3>
+      <p>Editing, annotation, imports, users and roles. A full stack with dev, test and production.</p>
+    </div>
+    <div class="block">
+      <h3>Passive phase</h3>
+      <p>Read-only. Replace the dynamic application by a <strong>static publication</strong> or a read-only API, drop dev and test, use shared generic viewers.</p>
+    </div>
+  </div>
+  <p class="takeaway">Design for the resources that will really be there: in the passive phase, close to zero.</p>
+  <aside class="notes">The second response is architectural, and it links straight to PAPA. Active and passive phases have different needs. While a project is active you need editing, annotation and user management, so a full stack makes sense. Once it becomes passive, nobody edits anymore. That is the moment to simplify: a static publication or a read-only API instead of a dynamic application, no separate dev and test environments, and shared generic viewers instead of project-specific code. Every dependency you keep is a maintenance commitment.</aside>
+</section>
+ -->
+
+<section id="thesis" class="bg-primary" data-background-color="#1E64C8">
+  <h2 class="thesis">2. Software architecture</h2>
+  <p class="thesis-sub">Design for the resources that will really be there</p>
+  <p class="thesis-sub">The interface is a temporary way in.<br>The research dataset is what has to last.</p>
+  <aside class="notes">This is the central idea of the rest of the talk. Research data should live for decades. The applications we build around it have a much shorter horizon. Too often data and application become entangled, and the data dies with the application. So: build every application so that data and presentation can be separated. Two consequences follow: agreements about the lifecycle, and an architecture that fits each phase.</aside>
+</section>
+
+<!-- 12 · Pihka (1.5 min) -->
+<section id="pihka" class="content-slide">
+  <div class="pihka-heading"><h2>2. Architecture: Pihka</h2><img class="pihka-logo inline-svg" src="images/pihka-logo.svg" alt="Pihka"></div>
+  <p class="lead">A searchable website with no application backend.</p>
+  <div class="pihka-layout">
+    <div>
+      <ul class="tight">
+        <li>The browser downloads the database and queries it locally.</li>
+        <li>Faceted and full-text search, detail and relation views.</li>
+        <li>Maps from local PMTiles files.</li>
+        <li>Plain JavaScript, no build step, few dependencies, all vendored.</li>
+      </ul>
+      <p class="takeaway">Deploy by copying one folder<br>to any web server.</p>
+    </div>
+    <img class="pihka-browser inline-svg" src="images/pihka-browser.svg" alt="A static folder delivers JavaScript, SQLite data and PMTiles maps to the browser, which runs queries locally using WebAssembly.">
+  </div>
+  <p class="source-line">github.com/GhentCDH/Pihka · SQLite is a Library of Congress recommended archival format</p>
+  <aside class="notes">Pihka is our implementation of that idea. Pihka means resin in Finnish: it preserves what it captures. It publishes a SQLite database as a website: the browser downloads the database and runs the queries itself, with SQLite compiled to WebAssembly. It offers faceted search, full-text search, detail pages, relations and maps, with basemaps from a local PMTiles file. It is plain JavaScript without a build step, all dependencies vendored, no CDN and no external services. Deployment means copying a folder. And SQLite is a Library of Congress recommended archival format with several independent implementations.</aside>
+</section>
+
+<!-- 13 · IPEM pyramids (1.5 min) -->
+<section id="ipem-archive" class="content-slide">
+  <h2>2. Architecture: Case study - IPEM archive</h2>
+  <p class="lead">Electronic music from the IPEM studio, Ghent, 1963–1987.</p>
+  <div class="stack-compare">
+    <div class="stack-col">
+      <h3>Before: Ruby on Rails app</h3>
+      <img class="stack-svg inline-svg" src="images/ipem-stack-before.svg" alt="Old stack, from the base up: Debian, Caddy, static file sharing, Puma, Ruby, database, ImageMagick, Rails and gems.">
+      <p class="stack-note"><span class="dot"></span>7 layers need active maintenance</p>
+    </div>
+    <div class="stack-arrow" aria-hidden="true">→</div>
+    <div class="stack-col">
+      <h3>After: Pihka, static files</h3>
+      <img class="stack-svg inline-svg" src="images/ipem-stack-after.svg" alt="New stack: only Debian, Caddy and static file sharing remain; Puma, Ruby, database, ImageMagick and Rails are gone.">
+      <p class="stack-note"><span class="dot"></span>2 layers, both shared with other sites</p>
+    </div>
+  </div>
+  <p class="stack-legend"><span class="key care"></span>needs active maintenance <span class="key static"></span>static files <span class="key absent"></span>no longer needed</p>
+  <aside class="notes">The IPEM archive was a Ruby on Rails application from 2019 to 2025. Running it meant keeping Ruby, Rails and its gems, ImageMagick, the database, a Puma application server running as a service, Caddy and Debian up to date. The image library even changed along the way, from one ImageMagick binding to another, which was a migration in itself. Every layer needed active maintenance, each upgrade could break the next, and every layer is exploit surface. The new version is built on Pihka: a folder of static files with a SQLite database that the browser queries. Static file sharing was already part of the old stack, for audio and images, so it stays. What remains on the server is Debian and Caddy serving static files, which we maintain anyway for other sites. No application process runs on the server any more.</aside>
+</section>
+<!-- 14 · IPEM live (1.5 min) -->
+<section id="ipem-archive-live" class="no-pad"
+         data-background-iframe="https://ipem-archive.ugent.be"
+         data-background-interactive
+         data-preload
+         data-url="ipem-archive.ugent.be"
+         data-url-label="Live: the full site, a folder of static files">
+  <aside class="notes">This is the real IPEM archive, not a screenshot. Faceted search, full-text search, detail pages and relations between works, composers, tapes and notebooks all work as before. No concessions were made to the interactive features. The whole site is a folder of static files with a 9 MB SQLite database that the browser queries; the server only hands out files. Try a search, open a composer, follow a link to a tape. Audio sits behind a password on the server and does not play inside the frame. This slide needs an internet connection.</aside>
+</section>
+
+<!-- 16 · Trade-offs (1 min) -->
+<section id="tradeoffs" class="content-slide">
+  <h2>2. Architecture: Trade-offs and limits</h2>
+  <div class="tradeoffs-layout">
+    <ul class="tight">
+      <li><strong>Read-only:</strong> publish and explore; manage and edit data elsewhere.</li>
+      <li><strong>Size:</strong> the browser downloads the database; optional HTTP-range mode supports larger ones.</li>
+      <li><strong>Minimal dependencies:</strong> some functionality must be implemented and maintained by the project.</li>
+      <li><strong>Hidden dependencies:</strong> external IIIF servers or map tiles break the “everything local” promise.</li>
+      <li><strong>Radical open data:</strong> the full database is published; nothing is held back.</li>
+      <li><strong>Still needed:</strong> web hosting, a domain and server security.</li>
+    </ul>
+    <img class="publication-boundary inline-svg" src="images/pihka-publication-boundary.svg" alt="Editing stays upstream. The public publication exposes the full database and a read-only browser view; hosting, a domain and server security remain necessary.">
+  </div>
+  <aside class="notes">This approach is not free. It fits bounded, read-only datasets. Pihka downloads the whole database by default; an optional HTTP range mode reads only the pages it needs for larger publications. Avoiding frameworks means we maintain some functionality ourselves, a cost we accept to avoid dependency churn. External IIIF endpoints or tile services are hidden dependencies, so we keep manifests, tiles and basemaps local. And a static site still needs a web server, a domain name and an owner, just far less of them.</aside>
+</section>
+
+<section id="pihka-principles" class="content-slide">
+  <h2>2. Architecture: Pihka ideas, generalized</h2>
+  <p class="lead">Beyond humanities and research datasets.</p>
+  <ul class="principle-hooks">
+    <li><img src="images/principle-risk.svg" alt=""><div><h3>Move the risk</h3><p>Change where work happens. A SQL injection in a downloaded copy of a database is <i>meh</i>.</p></div></li>
+    <li><img src="images/principle-boring.svg" alt=""><div><h3>Choose boring technology and simplicity</h3><p>Browsers, JavaScript, SQL and SQLite: have a good track record on backwards compatibility.</p></div></li>
+    <li><img src="images/principle-balance.svg" alt=""><div><h3>Balance dependencies and own code</h3><p>Both need maintenance. Choose the balance that fits your project.</p></div></li>
+    <li><img src="images/principle-cache.svg" alt=""><div><h3>Expect external services to change</h3><p>Owners, terms and endpoints change. Minimize reliance, cache what matters and degrade gracefully.</p></div></li>
+    <li><img src="images/principle-data.svg" alt=""><div><h3>Put structured data first</h3><p>As software gets cheaper to build, invest in structured, verified, openly reusable data. Applications change, data tends to live much longer.</p></div></li>
+  </ul>
+  <aside class="notes">These design ideas reach beyond the humanities. First, change the risk profile by moving work: querying a public read-only client-side database removes the need to accept database queries on an application server. This does not remove every security risk. Second, favor established technology with strong backward compatibility: browsers, JavaScript, SQL and SQLite. Third, balance dependencies against code maintained in the project; both carry maintenance commitments. Fourth, expect external service ownership, terms and endpoints to change; cache resources and allow graceful degradation. Finally, put structured, verified, openly reusable data at the center as software becomes easier to produce.</aside>
+</section>
+
+<!-- 17 · Takeaways (1 min) -->
+<section id="takeaways" class="content-slide">
+  <h2>Three takeaways</h2>
+  <img class="takeaway-symbols inline-svg" src="images/takeaway-symbols.svg" alt="Day zero, software layers and a database folder: plan the afterlife, count commitments and preserve data.">
+  <div class="takeaway-columns">
+    <div><h3>Agree on the afterlife<br>on day 0</h3><p>Lifecycle phases, an owner, an exit plan.<br>No silent renewal.</p><p>If maintenance is unfunded,<br>plan the archive now.</p></div>
+    <div><h3>Every dependency<br>is a commitment</h3><p>Count the layers you must maintain.</p><p>Development and test copies<br>multiply the work.</p></div>
+    <div><h3>Design a passive phase<br>for zero budget</h3><p>Put data before the application.</p><p>Keep the smallest footprint<br>that still serves users.</p></div>
+  </div>
+  <p class="source-line">For any research software that outlives its grant.</p>
+  <aside class="notes">Three things to take home. First, agree on the afterlife of research outputs before the project starts: phases, owner, exit plan, and no quiet renewal; if the funder does not allow maintenance costs, plan the archive from day one. Second, treat every dependency as a future maintenance commitment. Third, design the passive phase for a budget of zero: put the data first and choose the smallest operational footprint that still serves the users. None of this is specific to the humanities.</aside>
+</section>
+
+
+
+<!-- 18 · Closing -->
+<section class="ugent-closing bg-primary" data-background-color="#1E64C8">
+  <h2>Thank you</h2>
+  <p class="read-more">Questions?<br><a href="mailto:joren.six@ugent.be">joren.six@ugent.be</a></p>
+  <p class="paper-ref">Primary funding from Ghent University through GhentCDH.<br>
+    Additional support from CLARIAH-VL+ (FWO IRI grant I001525N, 2025–2028).</p>
+  <aside class="notes">Thank you. Questions?</aside>
+</section>
+
+<section id="references" class="content-slide">
+  <h2>References</h2>
+  <div class="reference-list">
+    <p>Smithies, J., Westling, C., Sichani, A.-M., Mellen, P. &amp; Ciula, A. (2019).<br>
+      <a href="#" target="_blank" rel="noopener">Managing 100 Digital Humanities Projects: Digital Scholarship &amp; Archiving in King's Digital Lab</a>.<br>
+      <em>Digital Humanities Quarterly</em>, 13(1).</p>
+    <p>Six, J. &amp; others (2026).<br>
+      Pihka Software: <a href="https://github.com/GhentCDH/Pihka" target="_blank" rel="noopener">github.com/GhentCDH/Pihka</a></p>
+    <p>Venters, C. C., Capilla, R., Nakagawa, E. Y., Betz, S., Penzenstadler, B., Crick, T. &amp; Brooks, I. (2023).<br>
+      <a href="https://doi.org/10.1016/j.infsof.2023.107316" target="_blank" rel="noopener">Sustainable software engineering: Reflections on advances in research and practice</a>.<br>
+      <em>Information and Software Technology</em>, 164, 107316.</p>
+    <p>The Endings Project.<br>
+      <a href="https://endings.uvic.ca/principles.html" target="_blank" rel="noopener">Endings Principles for Digital Longevity</a>.<br>
+      Accessed 30 November 2026.</p>
+    <p>Holmes, M., Jenstad, J. &amp; Huculak, J. M. (2023).<br>
+      <a href="https://dhq.digitalhumanities.org/vol/17/1/000671/000671.html" target="_blank" rel="noopener">Introduction to Special Issue: Project Resiliency in the Digital Humanities</a>.<br>
+      <em>Digital Humanities Quarterly</em>, 17(1).</p>
+  </div>
+  <aside class="notes">Smithies and colleagues describe the management and archiving of 100 digital humanities projects at King's Digital Lab. The Pihka manuscript by Joren Six and Mert Seven is a draft, dated 30 November 2026, prepared for submission to Digital Humanities Quarterly; it is not a published journal article. The linked BibTeX file contains the wider bibliography. Citation details checked against the local Pihka-DHQpaper repository.</aside>
+</section>
+
+</div>
+<img class="slide-logo" src="./theme-ugent/images/logo_ugent_en.svg" alt="" style="display:none">
+<p class="url-banner" hidden></p>
+</div>
+<script src="vendor/reveal.js/reveal.js"></script>
+<script src="vendor/reveal.js/plugin/notes.js"></script>
+<script src="deck.js?v=stack-captions"></script>
+</body>
+</html>
